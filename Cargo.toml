@@ -1,6 +1,6 @@
 [package]
 name = "tcp-changes"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 license = "MIT"
 description = "Change-aware TCP transport helpers for Wavey media services"
@@ -14,4 +14,4 @@ tokio = { version = "1.35.1", features = ["full"] }
 tracing-subscriber = { version = "0.3.18", features = ["env-filter", "json"] }
 tokio-rustls = { version = "0.26.4", default-features = false, features = ["aws-lc-rs", "logging", "tls12"] }
 rustls = { version = "0.23.40", default-features = false, features = ["aws_lc_rs", "logging", "prefer-post-quantum", "std"] }
-tls-helpers = { git = "https://github.com/wavey-ai/tls-helpers.git", rev = "3106e9f5f71b62410b826144011057b67446a7a2" }
+tls-helpers = { version = "0.3.0", git = "https://github.com/wavey-ai/tls-helpers.git", rev = "63dfdb206ffe85a4a2f1c89cdd3e743a3e935e99" }

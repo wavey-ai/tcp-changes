@@ -480,7 +480,7 @@ dependencies = [
 
 [[package]]
 name = "tcp-changes"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "bytes",
  "rustls",
@@ -503,8 +503,8 @@ dependencies = [
 
 [[package]]
 name = "tls-helpers"
-version = "0.2.0"
-source = "git+https://github.com/wavey-ai/tls-helpers.git?rev=3106e9f5f71b62410b826144011057b67446a7a2#3106e9f5f71b62410b826144011057b67446a7a2"
+version = "0.3.0"
+source = "git+https://github.com/wavey-ai/tls-helpers.git?rev=63dfdb206ffe85a4a2f1c89cdd3e743a3e935e99#63dfdb206ffe85a4a2f1c89cdd3e743a3e935e99"
 dependencies = [
  "base64",
  "rustls",
